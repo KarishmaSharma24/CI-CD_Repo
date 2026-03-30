@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First CI/CD App</title>
+</head>
+<body>
+  <h1>Hello from CI/CD 🚀</h1>
+</body>
+</html>
